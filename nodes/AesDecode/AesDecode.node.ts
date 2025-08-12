@@ -65,13 +65,7 @@ export class AesDecode implements INodeType {
 				});
 				const decryptedText = decrypted.toString(CryptoJS.enc.Utf8);
 
-				// Mirror decode.js which returns JSON.stringify of the text
-				// const jsonStringified = JSON.stringify(decryptedText);
-
-				const item = {
-					json: undefined as any
-				};
-				// item.json.decryptedJsonString = jsonStringified;
+				const item = items[itemIndex]
 
 				// Try to parse JSON if possible without failing the node
 				try {
